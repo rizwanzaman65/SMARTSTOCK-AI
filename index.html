@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>SmartStock AI Inventory System</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/logo1.png" rel="icon">
+  <link href="assets/img/logo1.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+ 
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <img src="assets/img/logo1.png" alt="">
+        <!-- <h1 class="sitename">Bikin</h1> -->
+      </a>
+
+    <nav id="navmenu" class="navmenu">
+  <ul>
+    <li><a href="#hero" class="active">Home</a></li>
+     <li><a href="#about">About</a></li>
+    <li><a href="#features">Features</a></li>
+    
+         <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+</nav>
+
+    <div class="header-social-links">
+
+
+  <!-- Dashboard Button -->
+  <a href="dashboard.html" class="btn btn-sm btn- ms-3" style="color: white; background-color: #484987;">
+    <i class="bi bi-speedometer2"></i> Dashboard
+  </a>
+
+</div>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+   <!-- Hero Section -->
+<section id="hero" class="hero section">
+
+  <div class="container d-flex flex-column justify-content-center align-items-center text-center position-relative" data-aos="zoom-out">
+    
+    <!-- Your Project Image -->
+    <img src="assets/img/fyp.png" class="img-fluid animated mb-4" alt="SmartStock AI">
+
+    <!-- Heading -->
+    <h1>SmartStock AI Inventory System</span></h1>
+
+    <!-- Subheading -->
+    <p class="mb-4">
+      An IoT-Based Intelligent Inventory Management System that automates stock monitoring, 
+      provides real-time insights, and predicts future inventory needs using AI.
+    </p>
+
+    <!-- Buttons -->
+    <div class="d-flex">
+      <a href="#features" class="btn-get-started scrollto">Explore Features</a>
+
+    </div>
+
+  </div>
+
+</section>
+
+    <!-- Clients Section -->
+    <section id="clients" class="clients section light-background">
+
+      <div class="container" data-aos="fade-up">
+
+        <div class="row gy-4">
+
+          <div class="col-xl-2 col-md-3 col-6 client-logo">
+            <img src="assets/img/clients/client-1.png" class="img-fluid" alt="">
+          </div><!-- End Client Item -->
+
+          <div class="col-xl-2 col-md-3 col-6 client-logo">
+            <img src="assets/img/clients/client-2.png" class="img-fluid" alt="">
+          </div><!-- End Client Item -->
+
+          <div class="col-xl-2 col-md-3 col-6 client-logo">
+            <img src="assets/img/clients/client-3.png" class="img-fluid" alt="">
+          </div><!-- End Client Item -->
+
+          <div class="col-xl-2 col-md-3 col-6 client-logo">
+            <img src="assets/img/clients/client-4.png" class="img-fluid" alt="">
+          </div><!-- End Client Item -->
+
+          <div class="col-xl-2 col-md-3 col-6 client-logo">
+            <img src="assets/img/clients/client-5.png" class="img-fluid" alt="">
+          </div><!-- End Client Item -->
+
+          <div class="col-xl-2 col-md-3 col-6 client-logo">
+            <img src="assets/img/clients/client-6.png" class="img-fluid" alt="">
+          </div><!-- End Client Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Clients Section -->
+
+  <!-- About Section -->
+<section id="about" class="about section">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>About SmartStock AI</h2>
+    <p>Revolutionizing inventory management through IoT and Artificial Intelligence</p>
+  </div><!-- End Section Title -->
+
+  <div class="container">
+
+    <div class="row gy-4">
+
+      <!-- Left Content -->
+      <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="100">
+        <p>
+          SmartStock AI is a Final Year Project designed to automate and improve traditional inventory systems. 
+          It integrates IoT sensors with Artificial Intelligence to provide real-time stock monitoring, 
+          reduce manual effort, and enhance business efficiency.
+        </p>
+
+        <ul>
+          <li><i class="bi bi-check2-circle"></i> 
+            <span>Real-time inventory tracking using IoT sensors</span>
+          </li>
+
+          <li><i class="bi bi-check2-circle"></i> 
+            <span>AI-based demand prediction and smart decision making</span>
+          </li>
+
+          <li><i class="bi bi-check2-circle"></i> 
+            <span>Automated alerts for low stock and restocking</span>
+          </li>
+
+          <li><i class="bi bi-check2-circle"></i> 
+            <span>Cloud-based dashboard for easy access and monitoring</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right Content -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+        <p>
+          This system is specially designed for small businesses, warehouses, and retail stores 
+          that face challenges like overstocking, stock shortages, and human errors. 
+          SmartStock AI helps businesses make smarter decisions by providing accurate data insights 
+          and predictive analytics.
+        </p>
+
+        <p>
+          By combining modern technologies like IoT, cloud computing, and AI, our system ensures 
+          better inventory control, cost reduction, and improved operational efficiency.
+        </p>
+
+   
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- Features Section -->
+<section id="features" class="features section">
+
+  <div class="container">
+
+    <!-- 🔷 Feature 1 -->
+    <div class="row gy-4 align-items-center features-item">
+      <div class="col-md-5 d-flex align-items-center" data-aos="zoom-out" data-aos-delay="100">
+        <img src="assets/img/features-1.png" class="img-fluid" alt="IoT Sensors">
+      </div>
+      <div class="col-md-7" data-aos="fade-up" data-aos-delay="100">
+        <h3>Real-Time Inventory Tracking with IoT Sensors</h3>
+        <p class="fst-italic">
+          SmartStock AI uses IoT sensors to automatically monitor inventory levels without manual input.
+        </p>
+        <ul>
+          <li><i class="bi bi-check"></i><span> Automatic stock level detection</span></li>
+          <li><i class="bi bi-check"></i><span> Continuous real-time updates</span></li>
+          <li><i class="bi bi-check"></i><span> Reduces human errors and manual work</span></li>
+        </ul>
+      </div>
+    </div><!-- Features Item -->
+
+    <!-- 🔷 Feature 2 -->
+    <div class="row gy-4 align-items-center features-item">
+      <div class="col-md-5 order-1 order-md-2 d-flex align-items-center" data-aos="zoom-out" data-aos-delay="200">
+        <img src="assets/img/features-2.png" class="img-fluid" alt="Dashboard">
+      </div>
+      <div class="col-md-7 order-2 order-md-1" data-aos="fade-up" data-aos-delay="200">
+        <h3>Interactive Dashboard & Data Visualization</h3>
+        <p class="fst-italic">
+          A user-friendly dashboard provides complete visibility of inventory and system performance.
+        </p>
+        <p>
+          Users can easily monitor stock levels, view analytics, and manage products through an intuitive interface.
+        </p>
+      </div>
+    </div><!-- Features Item -->
+
+    <!-- 🔷 Feature 3 -->
+    <div class="row gy-4 align-items-center features-item">
+      <div class="col-md-5 d-flex align-items-center" data-aos="zoom-out">
+        <img src="assets/img/features-3.png" class="img-fluid" alt="AI Prediction">
+      </div>
+      <div class="col-md-7" data-aos="fade-up">
+        <h3>AI-Based Demand Prediction</h3>
+        <p>
+          SmartStock AI analyzes historical data to predict future inventory demand and optimize stock levels.
+        </p>
+        <ul>
+          <li><i class="bi bi-check"></i><span> Predict future stock requirements</span></li>
+          <li><i class="bi bi-check"></i><span> Improve business decision making</span></li>
+          <li><i class="bi bi-check"></i><span> Reduce overstocking and shortages</span></li>
+        </ul>
+      </div>
+    </div><!-- Features Item -->
+
+    <!-- 🔷 Feature 4 -->
+    <div class="row gy-4 align-items-center features-item">
+      <div class="col-md-5 order-1 order-md-2 d-flex align-items-center" data-aos="zoom-out">
+        <img src="assets/img/features-4.png" class="img-fluid" alt="Alerts">
+      </div>
+      <div class="col-md-7 order-2 order-md-1" data-aos="fade-up">
+        <h3>Smart Alerts & Notifications</h3>
+        <p class="fst-italic">
+          Get instant alerts when stock levels are low or critical actions are required.
+        </p>
+        <p>
+          Notifications help businesses respond quickly, avoid losses, and maintain smooth operations.
+        </p>
+      </div>
+    </div><!-- Features Item -->
+
+  </div>
+
+</section>
+
+   <!-- Why Us Section -->
+<section id="why-us" class="why-us section">
+
+  <div class="container">
+
+    <div class="row no-gutters">
+
+      <!-- 🔷 01 -->
+      <div class="col-lg-4 col-md-6 card" data-aos="fade-up" data-aos-delay="100">
+        <span>01</span>
+        <h4>Smart Automation</h4>
+        <p>Our system automates inventory management using IoT sensors, reducing manual work and increasing efficiency.</p>
+      </div><!-- End Card Item -->
+
+      <!-- 🔷 02 -->
+      <div class="col-lg-4 col-md-6 card" data-aos="fade-up" data-aos-delay="200">
+        <span>02</span>
+        <h4>Real-Time Monitoring</h4>
+        <p>Track stock levels instantly with live updates, ensuring accurate and up-to-date inventory information.</p>
+      </div><!-- End Card Item -->
+
+      <!-- 🔷 03 -->
+      <div class="col-lg-4 col-md-6 card" data-aos="fade-up" data-aos-delay="300">
+        <span>03</span>
+        <h4>AI-Based Predictions</h4>
+        <p>Advanced AI analyzes historical data to predict future demand and helps in better decision making.</p>
+      </div><!-- End Card Item -->
+
+      <!-- 🔷 04 -->
+      <div class="col-lg-4 col-md-6 card" data-aos="fade-up" data-aos-delay="400">
+        <span>04</span>
+        <h4>Error Reduction</h4>
+        <p>Minimize human errors with automated tracking and smart system controls for accurate inventory handling.</p>
+      </div><!-- End Card Item -->
+
+      <!-- 🔷 05 -->
+      <div class="col-lg-4 col-md-6 card" data-aos="fade-up" data-aos-delay="500">
+        <span>05</span>
+        <h4>Cost Efficiency</h4>
+        <p>Reduce losses caused by overstocking or stockouts, helping businesses save money and optimize resources.</p>
+      </div><!-- End Card Item -->
+
+      <!-- 🔷 06 -->
+      <div class="col-lg-4 col-md-6 card" data-aos="fade-up" data-aos-delay="600">
+        <span>06</span>
+        <h4>User-Friendly System</h4>
+        <p>A simple and interactive dashboard allows users to easily manage inventory without technical complexity.</p>
+      </div><!-- End Card Item -->
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- Services Section -->
+<section id="services" class="services section">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Our Services</h2>
+    <p>Smart solutions designed to automate and optimize inventory management using IoT and AI</p>
+  </div><!-- End Section Title -->
+
+  <div class="container">
+
+    <div class="row gy-4">
+
+      <!-- 🔷 Service 1 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-item position-relative">
+          <div class="icon">
+            <i class="bi bi-wifi"></i>
+          </div>
+          <h3>IoT-Based Tracking</h3>
+          <p>Monitor inventory automatically using IoT sensors that provide real-time stock updates without manual effort.</p>
+        </div>
+      </div><!-- End Service Item -->
+
+      <!-- 🔷 Service 2 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="service-item position-relative">
+          <div class="icon">
+            <i class="bi bi-bar-chart"></i>
+          </div>
+          <h3>Real-Time Dashboard</h3>
+          <p>Access a smart dashboard to view inventory status, analytics, and performance insights in real time.</p>
+        </div>
+      </div><!-- End Service Item -->
+
+      <!-- 🔷 Service 3 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="service-item position-relative">
+          <div class="icon">
+            <i class="bi bi-cpu"></i>
+          </div>
+          <h3>AI Demand Prediction</h3>
+          <p>Use AI algorithms to predict future stock needs and make smarter business decisions.</p>
+        </div>
+      </div><!-- End Service Item -->
+
+      <!-- 🔷 Service 4 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+        <div class="service-item position-relative">
+          <div class="icon">
+            <i class="bi bi-bell"></i>
+          </div>
+          <h3>Smart Alerts System</h3>
+          <p>Receive instant notifications for low stock, out-of-stock items, and critical inventory updates.</p>
+        </div>
+      </div><!-- End Service Item -->
+
+      <!-- 🔷 Service 5 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+        <div class="service-item position-relative">
+          <div class="icon">
+            <i class="bi bi-cloud"></i>
+          </div>
+          <h3>Cloud Data Management</h3>
+          <p>Securely store and access inventory data anytime, anywhere using cloud-based technology.</p>
+        </div>
+      </div><!-- End Service Item -->
+
+      <!-- 🔷 Service 6 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+        <div class="service-item position-relative">
+          <div class="icon">
+            <i class="bi bi-gear"></i>
+          </div>
+          <h3>System Integration</h3>
+          <p>Easily integrate with existing systems and scale your inventory management with flexible solutions.</p>
+        </div>
+      </div><!-- End Service Item -->
+
+    </div>
+
+  </div>
+
+</section>
+
+
+  
+
+  <!-- Team Section -->
+<section id="team" class="team section">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Our Team</h2>
+    <p>Meet the team behind SmartStock AI </p>
+  </div>
+
+  <div class="container">
+    <div class="row gy-4">
+
+      <!-- 🔷 FYP Coordinator -->
+      <div class="col-lg-6" data-aos="fade-up">
+        <div class="team-member d-flex align-items-start">
+          <div class="pic">
+            <img src="assets/img/1.png" class="img-fluid" alt="">
+          </div>
+          <div class="member-info">
+            <h4>Dr. Mazhar Ali Dootio</h4>
+            <span>FYP Co-Coordinator</span>
+            <p>Provided academic guidance and oversight for the successful completion of the project.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🔷 Supervisor -->
+      <div class="col-lg-6" data-aos="fade-up">
+        <div class="team-member d-flex align-items-start">
+          <div class="pic">
+            <img src="assets/img/2.png" class="img-fluid" alt="">
+          </div>
+          <div class="member-info">
+            <h4>Miss Nadia Murad</h4>
+            <span>Project Supervisor</span>
+            <p>Supervised development, provided technical support, and guided the project implementation.</p>
+          </div>
+        </div>
+      </div>
+
+ <div class="row gy-4 text-center">
+
+  <!-- 🔷 Student 1 -->
+  <div class="col-lg-3 col-md-6" data-aos="fade-up">
+    <div class="card p-3 shadow-sm border-0">
+      <img src="assets/img/Rizwan.png" class="card-img-top rounded-circle w-50 mx-auto mt-3" alt="">
+      <div class="card-body">
+        <h5 class="card-title mb-1">M. Rizwan</h5>
+        <p class="text-muted">B2331082</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 🔷 Student 2 -->
+  <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+    <div class="card p-3 shadow-sm border-0">
+      <img src="assets/img/sahir.png" class="card-img-top rounded-circle w-50 mx-auto mt-3" alt="">
+      <div class="card-body">
+        <h5 class="card-title mb-1">Sahir Solanki</h5>
+        <p class="text-muted">B2331105</p>
+      </div>
+    </div>
+  </div>
+
+<!-- 🔷 Student 4 -->
+  <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+    <div class="card p-3 shadow-sm border-0">
+      <img src="assets/img/Mah.png" class="card-img-top rounded-circle w-50 mx-auto mt-3" alt="">
+      <div class="card-body">
+        <h5 class="card-title mb-1">Mahesh Kumar</h5>
+        <p class="text-muted">B2231053</p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- 🔷 Student 3 -->
+  <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+    <div class="card p-3 shadow-sm border-0">
+      <img src="assets/img/Mujahid.png" class="card-img-top rounded-circle w-50 mx-auto mt-3" alt="">
+      <div class="card-body">
+        <h5 class="card-title mb-1">Mujahid Khan</h5>
+        <p class="text-muted">B2331093</p>
+      </div>
+    </div>
+  </div>
+
+  
+</div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- Faq Section -->
+<section id="faq" class="faq section">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Frequently Asked Questions</h2>
+    <p>Common questions about SmartStock AI IoT-Based Inventory Management System</p>
+  </div>
+
+  <div class="container">
+
+    <div class="row justify-content-center">
+
+      <div class="col-lg-8">
+
+        <div class="faq-container">
+
+          <div class="faq-item faq-active" data-aos="fade-up" data-aos-delay="200">
+            <i class="faq-icon bi bi-question-circle"></i>
+            <h3>What is SmartStock AI?</h3>
+            <div class="faq-content">
+              <p>SmartStock AI is an IoT and AI-based inventory management system that automates stock tracking, predicts future inventory needs, and provides real-time monitoring through a web dashboard.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+            <i class="faq-icon bi bi-question-circle"></i>
+            <h3>How does the IoT system work in this project?</h3>
+            <div class="faq-content">
+              <p>IoT sensors are used to collect real-time stock data such as quantity or weight. This data is sent to the system dashboard for live monitoring and analysis.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+            <i class="faq-icon bi bi-question-circle"></i>
+            <h3>What role does AI play in SmartStock AI?</h3>
+            <div class="faq-content">
+              <p>The AI module analyzes past inventory usage patterns and predicts future stock requirements. It also generates alerts for low stock and restocking suggestions.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+            <i class="faq-icon bi bi-question-circle"></i>
+            <h3>Who can use this system?</h3>
+            <div class="faq-content">
+              <p>This system is designed for small businesses, retail shops, e-commerce stores, and warehouses to help them manage inventory efficiently.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="600">
+            <i class="faq-icon bi bi-question-circle"></i>
+            <h3>What technologies are used in this project?</h3>
+            <div class="faq-content">
+              <p>SmartStock AI uses IoT sensors for data collection, Laravel for web development, AI for prediction, and a database system for storing inventory records.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- /Faq Section -->
+
+   <!-- Contact Section -->
+<section id="contact" class="contact section light-background">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Contact</h2>
+    <p>Get in touch with us for SmartStock AI system support, demo, or project collaboration</p>
+  </div>
+
+  <div class="container" data-aos="fade" data-aos-delay="100">
+
+    <div class="row gy-4">
+
+      <!-- Contact Info -->
+      <div class="col-lg-4">
+
+        <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+          <i class="bi bi-geo-alt flex-shrink-0"></i>
+          <div>
+            <h3>Address</h3>
+            <p>Benazir Bhutto Shaheed University Lyari, Karachi Pakistan
+</p>
+          </div>
+        </div>
+
+        <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+          <i class="bi bi-telephone flex-shrink-0"></i>
+          <div>
+            <h3>Call Us</h3>
+            <p>Available on request (FYP Team Support)</p>
+          </div>
+        </div>
+
+        <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+          <i class="bi bi-envelope flex-shrink-0"></i>
+          <div>
+            <h3>Email Us</h3>
+            <p>smartstockai.fyp@gmail.com</p>
+          </div>
+        </div>
+
+      </div>
+<!-- Contact Form -->
+<div class="col-lg-8">
+  <form action="https://api.web3forms.com/submit" data-aos="fade-up" data-aos-delay="200" method="POST">
+    
+    <!-- Required hidden fields -->
+    <input type="hidden" name="access_key" value="4fed42a5-9761-4b60-afcf-c8e1fccd9a7b">
+    <input type="hidden" name="redirect_url" value="https://yourwebsite.com/thank-you.html">
+    <input type="hidden" name="subject" value="New Contact Form Submission">
+    
+    <div class="row gy-4">
+      <div class="col-md-6">
+        <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+      </div>
+
+      <div class="col-md-6">
+        <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+      </div>
+
+      <div class="col-md-12">
+        <input type="text" name="subject_field" class="form-control" placeholder="Subject" required>
+      </div>
+
+      <div class="col-md-12">
+        <textarea name="message" class="form-control" rows="6" placeholder="Message" required></textarea>
+      </div>
+
+      <div class="col-md-12 text-center">
+        <div class="loading" style="display: none;">Loading...</div>
+        <div class="error-message" style="display: none; color: red;"></div>
+        <div class="sent-message" style="display: none; color: green;">Your message has been sent successfully. Thank you!</div>
+        
+        <button type="submit" class="btn btn-secondary">Send Message</button>
+      </div>
+    </div>
+  </form>
+</div>
+
+<!-- Add JavaScript for better UX -->
+<script>
+document.querySelector('form').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  
+  const form = e.target;
+  const loading = form.querySelector('.loading');
+  const errorMsg = form.querySelector('.error-message');
+  const successMsg = form.querySelector('.sent-message');
+  
+  // Hide previous messages
+  errorMsg.style.display = 'none';
+  successMsg.style.display = 'none';
+  loading.style.display = 'block';
+  
+  try {
+    const response = await fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: {
+        'Accept': 'application/json'
+      }
+    });
+    
+    const data = await response.json();
+    
+    if (data.success) {
+      successMsg.style.display = 'block';
+      form.reset();
+      setTimeout(() => {
+        successMsg.style.display = 'none';
+      }, 5000);
+    } else {
+      throw new Error(data.message || 'Something went wrong');
+    }
+  } catch (error) {
+    errorMsg.textContent = error.message || 'Failed to send message. Please try again.';
+    errorMsg.style.display = 'block';
+  } finally {
+    loading.style.display = 'none';
+  }
+});
+</script>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- /Contact Section -->
+
+  </main>
+
+ <footer id="footer" class="footer">
+
+  <div class="container footer-top">
+    <div class="row gy-4">
+
+      <!-- About -->
+      <div class="col-lg-4 col-md-6 footer-about">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <span class="sitename">SmartStock AI</span>
+        </a>
+
+        <div class="footer-contact pt-3">
+          <p>Benazir Bhutto Shaheed University Lyari</p>
+          <p>Karachi, Sindh, Pakistan</p>
+          <p class="mt-3"><strong>Phone:</strong> <span>FYP Team Contact (Available on request)</span></p>
+          <p><strong>Email:</strong> <span>smartstockai.fyp@gmail.com</span></p>
+        </div>
+
+        <div class="social-links d-flex mt-4">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+          <a href="#"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+
+      <!-- Useful Links -->
+      <div class="col-lg-2 col-md-3 footer-links">
+        <h4>Project Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Features -->
+      <div class="col-lg-2 col-md-3 footer-links">
+        <h4>Key Features</h4>
+        <ul>
+          <li><a href="dashboard.html">IoT Stock Monitoring</a></li>
+          <li><a href="dashboard.html">AI Prediction System</a></li>
+          <li><a href="dashboard.html">Real-Time Dashboard</a></li>
+          <li><a href="dashboard.html">Low Stock Alerts</a></li>
+          <li><a href="dashboard.html">Inventory Optimization</a></li>
+        </ul>
+      </div>
+
+    <!-- Newsletter -->
+<div class="col-lg-4 col-md-12 footer-newsletter">
+  <h4>Project Updates</h4>
+  <p>Stay updated with SmartStock AI development progress and features.</p>
+
+  <form action="https://api.web3forms.com/submit" method="POST">
+    
+    <!-- 🔑 Your Access Key -->
+    <input type="hidden" name="access_key" value="4fed42a5-9761-4b60-afcf-c8e1fccd9a7b">
+
+    <!-- Optional Settings -->
+    <input type="hidden" name="subject" value="Newsletter Subscription">
+    <input type="hidden" name="from_name" value="SmartStock AI Newsletter">
+    <input type="hidden" name="redirect" value="">
+
+    <div class="newsletter-form">
+      <input type="email" name="email" placeholder="Enter your email" required>
+      <input type="submit" value="Subscribe">
+    </div>
+
+  </form>
+</div>
+
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class="container copyright text-center mt-4">
+    <p>© <span>2026</span> <strong class="px-1 sitename">SmartStock AI</strong> <span>Final Year Project</span></p>
+
+    <div class="credits">
+      Designed & Developed by BSCS Students  
+      Benazir Bhutto Shaheed University Lyari, Karachi
+    </div>
+  </div>
+
+</footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

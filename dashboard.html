@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartStock Dashboard</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body {
+    background: #f4f6f9;
+}
+
+/* Sidebar */
+.sidebar {
+    height: 100vh;
+    background: #484987;
+    color: white;
+    position: fixed;
+    width: 220px;
+    left: 0;
+    top: 0;
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+.sidebar a {
+    color: white;
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background: black;
+}
+
+/* Overlay */
+#overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    z-index: 999;
+}
+
+#overlay.active {
+    display: block;
+}
+
+/* Main */
+.main {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+/* Topbar */
+.topbar {
+    background: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+/* Menu Button */
+.menu-btn {
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+}
+
+/* Mobile Responsive */
+@media (max-width: 991px) {
+    .sidebar {
+        left: -220px;
+    }
+
+    .sidebar.active {
+        left: 0;
+    }
+
+    .main {
+        margin-left: 0;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Overlay -->
+<div id="overlay"></div>
+
+<!-- Sidebar -->
+<div class="sidebar p-3" id="sidebar">
+    <h4>SmartStock</h4>
+    <hr>
+
+    <a href="#"><i class="bi bi-speedometer2"></i> Dashboard</a>
+    <a href="#"><i class="bi bi-box"></i> Inventory</a>
+    <a href="#"><i class="bi bi-bar-chart"></i> Analytics</a>
+    <a href="#"><i class="bi bi-bell"></i> Alerts</a>
+    <a href="#"><i class="bi bi-gear"></i> Settings</a>
+</div>
+
+<!-- Main Content -->
+<div class="main">
+
+    <!-- Topbar -->
+    <div class="topbar d-flex justify-content-between align-items-center mb-4">
+        <div class="d-flex align-items-center gap-3">
+            <i class="bi bi-list menu-btn" onclick="toggleSidebar()"></i>
+            <h5 class="mb-0">Dashboard</h5>
+        </div>
+        <i class="bi bi-person-circle fs-4"></i>
+    </div>
+
+    <!-- Stats -->
+    <div class="row g-3 mb-4">
+        <div class="col-lg-3 col-md-6 col-12">
+            <div class="card p-3 shadow-sm">
+                <h6>Total Products</h6>
+                <h3>1,250</h3>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-12">
+            <div class="card p-3 shadow-sm">
+                <h6>Low Stock</h6>
+                <h3 class="text-danger">32</h3>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-12">
+            <div class="card p-3 shadow-sm">
+                <h6>Out of Stock</h6>
+                <h3 class="text-warning">12</h3>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-12">
+            <div class="card p-3 shadow-sm">
+                <h6>Revenue</h6>
+                <h3>$8,540</h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chart + Alerts -->
+    <div class="row g-3">
+        <div class="col-lg-8 col-12">
+            <div class="card p-3 shadow-sm">
+                <h6>Inventory Overview</h6>
+                <canvas id="chart"></canvas>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-12">
+            <div class="card p-3 shadow-sm">
+                <h6>Recent Alerts</h6>
+                <ul class="list-group">
+                    <li class="list-group-item text-danger">Item A low stock</li>
+                    <li class="list-group-item text-warning">Item B out of stock</li>
+                    <li class="list-group-item">Item C restocked</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Table -->
+    <div class="card p-3 shadow-sm mt-4">
+        <h6>Inventory Table</h6>
+
+        <div class="table-responsive">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Stock</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Item A</td>
+                        <td>5</td>
+                        <td class="text-danger">Low</td>
+                    </tr>
+                    <tr>
+                        <td>Item B</td>
+                        <td>0</td>
+                        <td class="text-warning">Out</td>
+                    </tr>
+                    <tr>
+                        <td>Item C</td>
+                        <td>50</td>
+                        <td class="text-success">Good</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+const sidebar = document.getElementById("sidebar");
+const overlay = document.getElementById("overlay");
+
+// Toggle Sidebar
+function toggleSidebar() {
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+}
+
+// Close on overlay click
+overlay.addEventListener("click", () => {
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+});
+
+// Close when clicking menu item (mobile)
+document.querySelectorAll(".sidebar a").forEach(link => {
+    link.addEventListener("click", () => {
+        if (window.innerWidth <= 991) {
+            sidebar.classList.remove("active");
+            overlay.classList.remove("active");
+        }
+    });
+});
+
+// Chart
+const ctx = document.getElementById('chart');
+
+new Chart(ctx, {
+    type: 'line',
+    data: {
+        labels: ['Jan','Feb','Mar','Apr','May'],
+        datasets: [{
+            label: 'Stock Usage',
+            data: [30, 50, 40, 60, 70],
+            borderWidth: 2
+        }]
+    }
+});
+</script>
+
+</body>
+</html>
